@@ -1,0 +1,27 @@
+[
+  {
+    "id": "doc_001",
+    "text": "Chính sách làm việc từ xa của công ty ABC áp dụng cho tất cả nhân viên chính thức đã qua thời gian thử việc. Nhân viên được phép làm việc từ xa tối đa 2 ngày mỗi tuần, với điều kiện phải đăng ký trước trên hệ thống quản lý nhân sự ít nhất 24 giờ. Các cuộc họp quan trọng vào thứ Hai và thứ Sáu yêu cầu nhân viên phải có mặt tại văn phòng trừ trường hợp bất khả kháng.",
+    "source": "hr_policy.pdf"
+  },
+  {
+    "id": "doc_002",
+    "text": "Để bảo mật thông tin, nhân viên không được phép sử dụng các thiết bị lưu trữ ngoại vi (USB, ổ cứng di động) chưa được phê duyệt bởi bộ phận IT. Mọi dữ liệu công ty phải được lưu trữ trên OneDrive hoặc Server nội bộ. Việc vi phạm quy định bảo mật có thể dẫn đến kỷ luật mức độ cao nhất là sa thải.",
+    "source": "security_guidelines.txt"
+  },
+  {
+    "id": "doc_003",
+    "text": "Quy trình đổi mật khẩu hệ thống: Người dùng truy cập cổng thông tin nội bộ, chọn 'Cài đặt tài khoản', sau đó chọn 'Thay đổi mật khẩu'. Mật khẩu mới phải có ít nhất 12 ký tự, bao gồm chữ hoa, chữ thường, số và ít nhất một ký tự đặc biệt (!@#$%^&*). Mật khẩu không được trùng với 3 mật khẩu gần nhất.",
+    "source": "it_manual.md"
+  },
+  {
+    "id": "doc_004",
+    "text": "Hệ thống AI Assistant của công ty được huấn luyện để hỗ trợ giải đáp thắc mắc về quy trình nội bộ. Tuy nhiên, AI không có quyền thay đổi thông tin cá nhân của nhân viên hoặc thực hiện các phê duyệt tài chính. Các yêu cầu liên quan đến lương thưởng phải được gửi trực tiếp cho bộ phận C&B qua email hr-compensation@abc.com.",
+    "source": "ai_assistant_guide.pdf"
+  },
+  {
+    "id": "doc_005",
+    "text": "Về chế độ bảo hiểm: Ngoài bảo hiểm xã hội bắt buộc theo luật lao động, công ty ABC cung cấp gói bảo hiểm sức khỏe PVI Premium cho nhân viên và người thân (vợ/chồng, con cái). Hạn mức bồi thường ngoại trú tối đa là 15 triệu đồng/người/năm.",
+    "source": "benefits_summary.docx"
+  }
+]
